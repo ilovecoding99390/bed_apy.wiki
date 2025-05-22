@@ -10,7 +10,7 @@ import random
 
 async def main():  
     await bed_apy.connect("127.0.0.1:8080")  
-
+    await bed_apy.listen("PlayerMessage")
     # Generate random teleport destination  
     x, y, z = random.randint(-100, 100), random.randint(50, 100), random.randint(-100, 100)  
     await bed_apy.command(f"tp @p {x} {y} {z}")  
@@ -49,7 +49,7 @@ import random
 
 async def main():  
     await bed_apy.connect("127.0.0.1:8080")  
-
+    await bed_apy.listen("PlayerMessage")
     messages = [
         "I am the ruler of all mobs!",
         "Why is there lava above me?!",

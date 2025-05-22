@@ -17,4 +17,4 @@
 - **Version conflicts?** → Check for incompatible versions using `pip list`.  
 
 ## Finally 
--if nothing helps most functions have debug flags 
+-If nothing helps most functions have debug flags 

@@ -8,7 +8,8 @@
 - **Run `bed_apy.connect()` first** → This initializes the connection before calling other functions.  
 - **`bed_apy.command()` requires `bed_apy.listen(PlayerMessage)` first** → Ensure the listener is active before sending commands.  
 
-## Connection Issues  
+## Connection Issues
+- **Make sure you are on the internet**, Yes this needs internet.  
 - **Server not responding?** → Check if the Bedrock server is running and accessible.  
 - **Firewall blocking connection?** → Ensure the correct ports are open for communication.  
 
